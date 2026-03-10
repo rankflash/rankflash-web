@@ -1,0 +1,11 @@
+{
+  "name": "rankflash-ai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ASO pipeline and multi-app tracking — RankFlash AI",
+  "scripts": {
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "keywords": ["aso", "app-store-optimization", "rankings", "analytics"],
+  "license": "UNLICENSED"
+}

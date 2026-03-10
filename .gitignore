@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Env and secrets
+.env
+.env.local
+.env.*.local
+*.pem
+
+# Build and logs
+.next/
+out/
+dist/
+*.log
+npm-debug.log*
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# GCP / data (service account keys, local data)
+*-credentials.json
+service-account*.json
+.gcs/
