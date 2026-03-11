@@ -4,8 +4,37 @@
   "private": true,
   "description": "ASO pipeline and multi-app tracking — RankFlash AI",
   "scripts": {
+    "clean": "rm -rf .next",
+    "dev": "next dev",
+    "dev:clean": "rm -rf .next && next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
     "test": "echo \"No tests yet\" && exit 0"
   },
-  "keywords": ["aso", "app-store-optimization", "rankings", "analytics"],
-  "license": "UNLICENSED"
+  "keywords": [
+    "aso",
+    "app-store-optimization",
+    "rankings",
+    "analytics"
+  ],
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.78.0",
+    "firebase": "^12.10.0",
+    "firebase-admin": "^12.0.0",
+    "googleapis": "^171.4.0",
+    "lucide-react": "^0.546.0",
+    "next": "^15.1.6",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.2.1",
+    "autoprefixer": "^10.4.27",
+    "eslint": "^9",
+    "eslint-config-next": "15.2.1",
+    "postcss": "^8.5.8",
+    "tailwindcss": "^4.2.1"
+  }
 }

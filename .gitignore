@@ -4,8 +4,11 @@ node_modules/
 # Env and secrets
 .env
 .env.local
+.env.prod
 .env.*.local
+.env.*.prod
 *.pem
+.history/
 
 # Build and logs
 .next/
@@ -23,4 +26,5 @@ Thumbs.db
 # GCP / data (service account keys, local data)
 *-credentials.json
 service-account*.json
+*-firebase-adminsdk-*.json
 .gcs/
